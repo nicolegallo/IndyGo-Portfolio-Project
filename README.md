@@ -28,3 +28,6 @@ This project uses official GTFS (General Transit Feed Specification) data from I
 
 ## 🎯 Project Impact
 This project showcases data analytics and visualization skills applied to real-world transportation data, demonstrating how Python, SQL, and Tableau can support smarter transit planning. It serves as a foundation for future enhancements including predictive modeling, rider behavior analysis, and data-informed route restructuring.
+
+## Tableau Public
+https://public.tableau.com/views/IndyGo_NGallo_Data_Project/IndyGo_NGallo_Dashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
